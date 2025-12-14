@@ -1,0 +1,1 @@
+{"uuid": "35bf58c5-c6a1-4c01-8f5a-5ec5ab085c0d", "children": ["92a55f11-df92-4465-9f0b-f9008424083a"], "befores": [{"name": "get_list_ingredients", "status": "passed", "start": 1765725185132, "stop": 1765725185784}], "afters": [{"name": "get_list_ingredients::0", "status": "passed", "start": 1765725186473, "stop": 1765725186478}], "start": 1765725185132, "stop": 1765725186478}
